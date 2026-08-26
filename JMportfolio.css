@@ -1,6 +1,9 @@
 *{
   margin:0px;
   padding:0px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  scroll-behavior: smooth;
 }
 
 nav {
@@ -45,6 +48,26 @@ ul, li {
 ul {
   display: flex;
 }
+
+section{
+  min-height:100vh;
+  padding:8rem 12%;
+  width:100%;
+  position:relative;
+}
+
+.about{
+  display:flex;
+  align-items: left;
+  justify-content: left;
+}
+
+.about .about-container{
+  display:flex;
+  align-items: left;
+  justify-content: left;
+}
+
 
 
 
